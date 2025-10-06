@@ -58,8 +58,8 @@ class GenderRadioGroup extends StatelessWidget {
             onChanged: (value) => onChanged(value!),
         ),
         RadioListTile<String>
-          (title: const Text('Male'),
-          value: 'Male',
+          (title: const Text('Female'),
+          value: 'Female',
           groupValue: selectGender,
           onChanged: (value) => onChanged(value!),
         ),
